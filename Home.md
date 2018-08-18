@@ -12,3 +12,10 @@
 
 * https://nbgrader.readthedocs.io/
 * https://github.com/jupyter/nbgrader
+
+## Credits
+
+Data Science Group at Paderborn University
+
+* https://github.com/dice-group
+* http://dice.cs.uni-paderborn.de
