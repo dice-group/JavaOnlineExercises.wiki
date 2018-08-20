@@ -1,3 +1,7 @@
+# Contents
+
+* [[Installation]]
+
 # nbgraderutils
 
 ## Jupyter
