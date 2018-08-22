@@ -1,17 +1,20 @@
-# Contents
+# nbgraderutils
+
+## Wiki pages
 
 * [[Installation]]
 
-# nbgraderutils
+## Jupyter / iPython
 
-## Jupyter
+* iPython docs https://ipython.readthedocs.io
+* Jupyter notebook docs https://jupyter.readthedocs.io
 
 ### Jupyter kernels
 
 * List https://github.com/jupyter/jupyter/wiki/Jupyter-kernels
 * Java https://github.com/SpencerPark/IJava
-* C++ https://github.com/QuantStack/xeus-cling  
-  [Issue "function redifinition"](https://github.com/QuantStack/xeus-cling/issues/91#issuecomment-415074277)
+* C++ https://github.com/QuantStack/xeus-cling
+    * [Issue "function redifinition"](https://github.com/QuantStack/xeus-cling/issues/91#issuecomment-415074277)
 
 ## nbgrader
 
