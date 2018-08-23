@@ -1,3 +1,5 @@
+## SSH configuration
+
 **Generate a SSH key**  
 (`-N ''` sets empty password)  
 ```
@@ -20,4 +22,10 @@ ssh ADMIN@EXAMPLE.CS.UPB.DE          # Test
 **Troubleshooting: Fix permissions warning** 
 ```
 chmod go-rwx ~/.ssh/id_EXAMPLE_CS_UPB_DE
+```
+
+## Backup command
+(`-r` recursively copies directories)  
+```
+rsync -r -e ssh ADMIN@EXAMPLE.CS.UPB.DE:FILEORDIR LOCALDIR
 ```
