@@ -2,8 +2,10 @@
 
 ## Wiki pages
 
-* [[Installation]]
-* [[Backup]]
+* [[Installation]]  
+  Docker installation on VM starting with Ubuntu 16.04 LTS
+* [[Backup]]  
+  Using SSH/rsync to create backups
 
 ## Jupyter / iPython
 
