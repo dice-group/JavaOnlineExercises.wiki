@@ -3,6 +3,7 @@
 ## Wiki pages
 
 * [[Installation]]
+* [[Backup]]
 
 ## Jupyter / iPython
 
