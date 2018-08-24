@@ -26,3 +26,7 @@ Source: http://www.ubuntubuzz.com/2018/04/how-to-upgrade-ubuntu-from-1604-lts-to
     sudo docker run hello-world
 
 Source: https://docs.docker.com/install/linux/docker-ce/ubuntu/#os-requirements
+
+## Docker container creation (iPython / Java & C++ kernel / Jupyter notebook / nbgrader)
+
+Use the Dockerfile and the scripts in the repository: https://github.com/dice-group/nbgraderutils
