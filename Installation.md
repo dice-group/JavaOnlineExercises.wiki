@@ -27,6 +27,8 @@ Source: http://www.ubuntubuzz.com/2018/04/how-to-upgrade-ubuntu-from-1604-lts-to
 
 Source: https://docs.docker.com/install/linux/docker-ce/ubuntu/#os-requirements
 
-## Docker container creation (iPython / Java & C++ kernel / Jupyter notebook / nbgrader)
+## Docker container creation  (iPython / Java & C++ kernel / Jupyter notebook / nbgrader)
 
-Use the Dockerfile and the scripts in the repository: https://github.com/dice-group/nbgraderutils
+Download the shell scripts and the Dockerfile.  
+You can use git clone or wget.  
+https://github.com/dice-group/nbgraderutils
