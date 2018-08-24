@@ -6,7 +6,7 @@
   Docker installation on VM starting with Ubuntu 16.04 LTS
 * [[Backup]]  
   Using SSH/rsync to create backups
-* [[Software]]
+* [[Software]]  
   Links to used applications
 
 ## Credits
