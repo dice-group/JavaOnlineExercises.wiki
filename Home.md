@@ -8,6 +8,8 @@
   Using SSH/rsync to create backups
 * [[Software]]  
   Links to used applications
+* [[Commands]]  
+  Various helpful commands
 
 ## Credits
 
