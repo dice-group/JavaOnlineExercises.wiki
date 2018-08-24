@@ -1,3 +1,7 @@
+# Backup
+
+Commands to copy the home directory of the nbgrader admin and the nbgrader database.
+
 ## SSH configuration
 
 **Generate a SSH key**  
