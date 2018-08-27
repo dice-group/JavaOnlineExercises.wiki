@@ -42,6 +42,7 @@ Download the needed files:
     wget https://github.com/dice-group/nbgraderutils/blob/master/diceapp/docker/Dockerfile
     wget https://github.com/dice-group/nbgraderutils/blob/master/diceapp/scripts/build.sh
     wget https://github.com/dice-group/nbgraderutils/blob/master/diceapp/scripts/run.sh
-    wget https://github.com/dice-group/nbgraderutils/blob/master/diceapp/scripts/run.sh
+    wget https://github.com/dice-group/nbgraderutils/blob/master/diceapp/scripts/bash.sh
+    chmod +x *.sh
 
 Edit the files, if you want to change linux user names, docker container names, ports, or directories. 
