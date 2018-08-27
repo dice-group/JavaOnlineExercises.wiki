@@ -48,12 +48,12 @@ Download the needed files:
 Edit the files, if you want to change linux user names, docker container names, ports, or directories.  
 Build the docker image and run the docker container:
 
-    ./build.sh
-    ./run.sh
+    sudo ./build.sh
+    sudo ./run.sh
 
 Create passwords for admin and user (replace _PSW_):
 
-    ./bash.sh 
+    sudo ./bash.sh 
     usermod --password $(openssl passwd -1 PSW) nbgadmin
     usermod --password $(openssl passwd -1 PSW) nbguser
 
@@ -77,7 +77,7 @@ The URL depends on your configuration settings, e.g. [https://localhost/](https:
 
 Check, if the home directory of the respecitve user exists.
 
-    ./bash.sh 
+    sudo ./bash.sh 
     
     ls -la /home/
     drwxr-xr-x 4 root     root     4096 Aug 27 13:20 .
