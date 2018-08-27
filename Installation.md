@@ -57,11 +57,28 @@ Create passwords for admin and user (replace _PSW_):
     usermod --password $(openssl passwd -1 PSW) nbgadmin
     usermod --password $(openssl passwd -1 PSW) nbguser
 
-Ensure existence of configuration file:
+#### Ensure existence of configuration file:
 
-    mv /srv/jupyterhub/jupyterhub_config.py /srv/jupyterhub/jupyterhub_config.py.BACKUP1
-    mv /tmp/jupyterhub_config.py /srv/jupyterhub/jupyterhub_config.py.BACKUP2
-    cp /srv/jupyterhub/jupyterhub_config.py.BACKUP2 /srv/jupyterhub/jupyterhub_config.py
+    ls /srv/jupyterhub/jupyterhub_config.py
+
+If file does not exist, try:
+
+    mv /tmp/jupyterhub_config.py /srv/jupyterhub/jupyterhub_config.py
+
+If file does not exist, generate the file like described in the Dockerfile.
+
+#### Ensure existence of home directories
+
+    ls /home/
+
+If directory is empty, create the home directories for users:
+
+    mkhomedir_helper nbgadmin
+    mkhomedir_helper nbguser
+
+Other wise an error will occur: _Error: 500 POST /hub/api/users/USERNAME/server: Spawner failed to start [status=1]_.
+
+#### Restart
 
 Exit the docker container bash and restart the docker container to reload the configuration:
 
@@ -70,22 +87,3 @@ Exit the docker container bash and restart the docker container to reload the co
 
 You should be able to login and create notebooks via your browser.  
 The URL depends on your configuration settings, e.g. [https://localhost/](https://localhost/) or [http://localhost:8000/](http://localhost:8000/).
-
-## Error handling
-
-### Error: 500 POST /hub/api/users/USERNAME/server: Spawner failed to start [status=1].
-
-Check, if the home directory of the respecitve user exists.
-
-    sudo ./bash.sh 
-    
-    ls -la /home/
-    drwxr-xr-x 4 root     root     4096 Aug 27 13:20 .
-    drwxr-xr-x 1 root     root     4096 Aug 27 12:54 ..
-    
-    mkhomedir_helper nbgadmin
-    
-    ls -la /home/
-    drwxr-xr-x 4 root     root     4096 Aug 27 13:20 .
-    drwxr-xr-x 1 root     root     4096 Aug 27 12:54 ..
-    drwxr-xr-x 2 nbgadmin nbgadmin 4096 Aug 27 13:20 nbgadmin
