@@ -32,3 +32,8 @@
 
 * Docs https://nbgrader.readthedocs.io/
 * Code https://github.com/jupyter/nbgrader
+
+## nbgraderutils
+
+* Code https://github.com/dice-group/nbgraderutils
+* Wiki https://github.com/dice-group/nbgraderutils/wiki
