@@ -15,6 +15,7 @@ docker rm $(docker ps -a -q)
 docker rmi $(docker images -a -q)
 docker system prune -a
 ```
+Source: https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes
 
 ## Build docker images / start docker container / access bash
 
