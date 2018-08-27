@@ -68,6 +68,9 @@ Exit the docker container bash and restart the docker container to reload the co
     exit
     docker restart diceapp
 
+You should be able to login and create notebooks via your browser.  
+The URL depends on your configuration settings, e.g. [https://localhost/](https://localhost/) or [http://localhost:8000/](http://localhost:8000/).
+
 ## Error handling
 
 ### Error: 500 POST /hub/api/users/USERNAME/server: Spawner failed to start [status=1].
