@@ -45,4 +45,19 @@ Download the needed files:
     wget https://github.com/dice-group/nbgraderutils/blob/master/diceapp/scripts/bash.sh
     chmod +x *.sh
 
-Edit the files, if you want to change linux user names, docker container names, ports, or directories. 
+Edit the files, if you want to change linux user names, docker container names, ports, or directories.  
+Build the docker image and run the docker container:
+
+    ./build.sh
+    ./run.sh
+
+Create passwords for admin and user (replace _PSW_):
+
+    usermod --password $(openssl passwd -1 PSW) nbgadmin
+    usermod --password $(openssl passwd -1 PSW) nbguser
+
+Ensure existence of configuration file:
+
+    mv /srv/jupyterhub/jupyterhub_config.py /srv/jupyterhub/jupyterhub_config.py.BACKUP1
+    mv /tmp/jupyterhub_config.py /srv/jupyterhub/jupyterhub_config.py.BACKUP2
+    cp /srv/jupyterhub/jupyterhub_config.py.BACKUP2 /srv/jupyterhub/jupyterhub_config.py
