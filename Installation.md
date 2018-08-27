@@ -67,3 +67,22 @@ Exit the docker container bash and restart the docker container to reload the co
 
     exit
     docker restart diceapp
+
+## Error handling
+
+### Error: 500 POST /hub/api/users/USERNAME/server: Spawner failed to start [status=1].
+
+Check, if the home directory of the respecitve user exists.
+
+    ./bash.sh 
+    
+    ls -la /home/
+    drwxr-xr-x 4 root     root     4096 Aug 27 13:20 .
+    drwxr-xr-x 1 root     root     4096 Aug 27 12:54 ..
+    
+    mkhomedir_helper nbgadmin
+    
+    ls -la /home/
+    drwxr-xr-x 4 root     root     4096 Aug 27 13:20 .
+    drwxr-xr-x 1 root     root     4096 Aug 27 12:54 ..
+    drwxr-xr-x 2 nbgadmin nbgadmin 4096 Aug 27 13:20 nbgadmin
