@@ -53,6 +53,7 @@ Build the docker image and run the docker container:
 
 Create passwords for admin and user (replace _PSW_):
 
+    ./bash.sh 
     usermod --password $(openssl passwd -1 PSW) nbgadmin
     usermod --password $(openssl passwd -1 PSW) nbguser
 
@@ -61,3 +62,8 @@ Ensure existence of configuration file:
     mv /srv/jupyterhub/jupyterhub_config.py /srv/jupyterhub/jupyterhub_config.py.BACKUP1
     mv /tmp/jupyterhub_config.py /srv/jupyterhub/jupyterhub_config.py.BACKUP2
     cp /srv/jupyterhub/jupyterhub_config.py.BACKUP2 /srv/jupyterhub/jupyterhub_config.py
+
+Exit the docker container bash and restart the docker container to reload the configuration:
+
+    exit
+    docker restart diceapp
