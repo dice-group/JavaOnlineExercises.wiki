@@ -5,6 +5,13 @@
 * iPython docs https://ipython.readthedocs.io
 * Jupyter notebook docs https://jupyter.readthedocs.io
 
+### JupyterHub
+
+* Docs https://jupyterhub.readthedocs.io/
+    * Security https://jupyterhub.readthedocs.io/en/stable/getting-started/security-basics.html
+* Code https://github.com/jupyterhub/jupyterhub
+* Wiki https://github.com/jupyterhub/jupyterhub/wiki
+
 ### Jupyter kernels
 
 * List https://github.com/jupyter/jupyter/wiki/Jupyter-kernels
