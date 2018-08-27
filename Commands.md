@@ -15,3 +15,8 @@ docker rm $(docker ps -a -q)
 docker rmi $(docker images -a -q)
 docker system prune -a
 ```
+
+## Build docker images / start docker container / access bash
+
+Take a look into the scripts in the code repository:  
+https://github.com/dice-group/nbgraderutils
