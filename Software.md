@@ -1,16 +1,17 @@
 # Software
 
-## Jupyter / iPython
+## iPython
 
-* iPython docs https://ipython.readthedocs.io
-* Jupyter notebook docs https://jupyter.readthedocs.io
+* Docs https://ipython.readthedocs.io
+* Code https://github.com/ipython/ipython
+* Wiki https://github.com/ipython/ipython/wiki
 
-### JupyterHub
+## Jupyter
 
-* Docs https://jupyterhub.readthedocs.io/
-    * Security https://jupyterhub.readthedocs.io/en/stable/getting-started/security-basics.html
-* Code https://github.com/jupyterhub/jupyterhub
-* Wiki https://github.com/jupyterhub/jupyterhub/wiki
+* Docs https://jupyter.readthedocs.io
+* Code https://github.com/jupyter/jupyter
+* Wiki https://github.com/jupyter/jupyter/wiki
+
 
 ### Jupyter kernels
 
@@ -18,6 +19,14 @@
 * Java https://github.com/SpencerPark/IJava
 * C++ https://github.com/QuantStack/xeus-cling
     * [Issue "function redifinition"](https://github.com/QuantStack/xeus-cling/issues/91#issuecomment-415074277)
+
+
+## JupyterHub
+
+* Docs https://jupyterhub.readthedocs.io/
+    * Security https://jupyterhub.readthedocs.io/en/stable/getting-started/security-basics.html
+* Code https://github.com/jupyterhub/jupyterhub
+* Wiki https://github.com/jupyterhub/jupyterhub/wiki
 
 ## nbgrader
 
