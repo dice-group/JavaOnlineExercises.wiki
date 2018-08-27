@@ -33,3 +33,15 @@ Download the shell scripts and the Dockerfile.
 The files can be found in the code repository:  
 https://github.com/dice-group/nbgraderutils  
 You can use git clone or wget.  
+
+## Example for diceapp
+
+Login to your virtual machine via ssh.  
+Download the needed files:
+
+    wget https://github.com/dice-group/nbgraderutils/blob/master/diceapp/docker/Dockerfile
+    wget https://github.com/dice-group/nbgraderutils/blob/master/diceapp/scripts/build.sh
+    wget https://github.com/dice-group/nbgraderutils/blob/master/diceapp/scripts/run.sh
+    wget https://github.com/dice-group/nbgraderutils/blob/master/diceapp/scripts/run.sh
+
+Edit the files, if you want to change linux user names, docker container names, ports, or directories. 
