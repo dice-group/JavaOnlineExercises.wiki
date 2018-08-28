@@ -21,3 +21,11 @@ Source: https://www.digitalocean.com/community/tutorials/how-to-remove-docker-im
 
 Take a look into the scripts in the code repository:  
 https://github.com/dice-group/nbgraderutils
+
+## nbgrader import example
+
+    nbgrader db student import --db=sqlite:////home/nbgadmin/gradebook.db /full/path/to/file.csv
+
+    id,last_name,first_name
+    student2,Smith,Claudius
+    student1,Student1Last,Student1First
