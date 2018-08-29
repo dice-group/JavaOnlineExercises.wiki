@@ -37,3 +37,9 @@
 
 * Code https://github.com/dice-group/nbgraderutils
 * Wiki https://github.com/dice-group/nbgraderutils/wiki
+
+# Docker
+
+* Ubuntu https://hub.docker.com/_/ubuntu/
+* Jupyterhub https://hub.docker.com/r/jupyterhub/jupyterhub/
+* Jupyterhub 0.9.1 https://github.com/jupyterhub/jupyterhub/blob/0.9.1/Dockerfile
