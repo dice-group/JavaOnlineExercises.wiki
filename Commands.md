@@ -29,3 +29,7 @@ https://github.com/dice-group/nbgraderutils
     id,last_name,first_name
     student2,Smith,Claudius
     student1,Student1Last,Student1First
+
+## nbgrader export example
+
+    nbgrader export --db="sqlite:////tmp/gradebook.db" --to pggrades.csv
