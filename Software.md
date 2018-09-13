@@ -33,6 +33,7 @@
 
 * Docs https://nbgrader.readthedocs.io/
 * Code https://github.com/jupyter/nbgrader
+    * [Issue "Java assertions"](https://github.com/jupyter/nbgrader/issues/986)
 
 ## nbgraderutils
 
