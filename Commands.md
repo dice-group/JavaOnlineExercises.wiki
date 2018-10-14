@@ -9,6 +9,11 @@ docker image ls -a
 docker volume ls
 ```
 
+Stop all containers
+```
+docker kill $(docker ps -q)
+```
+
 Remove / delete all docker elements (be careful!)
 ```
 docker rm $(docker ps -a -q)
