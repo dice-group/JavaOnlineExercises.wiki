@@ -1,6 +1,4 @@
-# nbgraderutils
-
-## Wiki pages
+# nbgraderutils wiki
 
 * [[Installation]]  
   Docker installation on VM starting with Ubuntu 16.04 LTS
@@ -13,11 +11,11 @@
 * [[Commands]]  
   Various helpful commands
 
-## Notes
+# Notes
 
 * An (outdated) instance including a C++ kernel can be accessed in branch [dice-projectgroup-application](https://github.com/dice-group/nbgraderutils/tree/dice-projectgroup-application)
 
-## Credits
+# Credits
 
 Data Science Group at Paderborn University
 
