@@ -17,7 +17,7 @@ docker kill $(docker ps -q)
 Remove / delete all docker elements (be careful!)
 ```
 docker rm $(docker ps -a -q)
-docker rmi $(docker images -a -q)
+docker rmi -f $(docker images -a -q)
 docker system prune -a
 ```
 Source: https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes
