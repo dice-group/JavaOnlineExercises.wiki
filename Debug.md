@@ -1,5 +1,14 @@
 # Errors
 
+## Any error after mounting
+
+If there occurs any error after mounting (e.g. after execution of nbgraderutils run.sh), please check if the home directory of the admin user nbgadmin is empty. If it is empty, the contents may be overwrittern during the mount execution (see docker ducumentation [Mounting into a non-empty directory on the container](https://docs.docker.com/storage/bind-mounts/#mounting-into-a-non-empty-directory-on-the-container)). The following code indicates this error:
+
+```
+ls -a /home/nbgadmin/
+.  ..
+```
+
 ## 500 : Internal Server Error
 
 After login, there is the following error message:
