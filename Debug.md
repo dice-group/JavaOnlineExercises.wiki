@@ -32,6 +32,11 @@ drwxr-xr-x 2 nbgadmin nbgadmin 4096 Jan 22 22:22 nbgadmin
 drwxr-xr-x 2 nbguser  nbguser  4096 Jan 11 11:11 nbguser
 ```
 
+## Formgrader extension does not appear for the admin account
+
+In the admin home directory, there should be configuration files to enable the extensions.
+Check [section Extensions](#extensions) in this document to set the configuration.
+
 # General
 
 ## Configuration files
@@ -44,4 +49,60 @@ ls -l /mnt/
 total 0
 lrwxrwxrwx 1 root root 36 Jan 11 11:11 jupyterhub_config.py -> /srv/jupyterhub/jupyterhub_config.py
 lrwxrwxrwx 1 root root 41 Jan 11 11:11 nbgrader_config.py -> /opt/conda/etc/jupyter/nbgrader_config.py
+```
+
+## Extensions
+
+There are 4 nbgrader extensions (see [nbgrader docs](https://nbgrader.readthedocs.io/en/stable/user_guide/installation.html#nbgrader-extensions)).
+The default configuration for nbgraderutils should be:
+
+- create_assignment (admin: enabled, user: disabled)
+- validate_assignment (admin: enabled, user: disabled)
+- formgrader (admin: enabled, user: disabled)
+- assignment_list (all: enabled)
+
+This is configured in 4 files. They should contain:
+
+```
+tail /opt/conda/etc/jupyter/nbconfig/notebook.json 
+{
+  "load_extensions": {
+    "create_assignment/main": false,
+    "validate_assignment/main": false
+  }
+}
+
+tail /opt/conda/etc/jupyter/nbconfig/tree.json 
+{
+  "load_extensions": {
+    "formgrader/main": false,
+    "assignment_list/main": true
+  }
+}
+
+tail /home/nbgadmin/.jupyter/nbconfig/notebook.json 
+{
+  "load_extensions": {
+    "create_assignment/main": true,
+    "validate_assignment/main": true
+  }
+}
+
+tail /home/nbgadmin/.jupyter/nbconfig/tree.json 
+{
+  "load_extensions": {
+    "formgrader/main": true
+  }
+}
+```
+
+The code to create the configuration:
+
+```
+jupyter nbextension disable --sys-prefix create_assignment/main && \
+ runuser -l  nbgadmin -c '/opt/conda/bin/jupyter nbextension enable --user create_assignment/main' && \
+ jupyter nbextension disable --sys-prefix validate_assignment/main && \
+ runuser -l  nbgadmin -c '/opt/conda/bin/jupyter nbextension enable --user validate_assignment/main' && \
+ jupyter nbextension disable --sys-prefix formgrader/main --section=tree && \
+ runuser -l  nbgadmin -c '/opt/conda/bin/jupyter nbextension enable --user formgrader/main --section=tree'
 ```
