@@ -24,11 +24,18 @@ Source: https://www.digitalocean.com/community/tutorials/how-to-remove-docker-im
 
 ### Change host port of docker container
 
+- Get container names: `sudo docker container ls -a`
 - Get ID of container: `sudo docker inspect <CONTAINERNAME> | grep Id`
+- Stop container: `sudo docker stop <CONTAINERNAME>`
+- Stop docker: `systemctl stop docker`
 - Change port: `sudo nano /var/lib/docker/containers/<CONTAINERID>/hostconfig.json`
-- Restart docker (clear caches): `systemctl restart docker`
+- Start docker: `systemctl start docker`
 
-Source: https://stackoverflow.com/questions/19335444/how-do-i-assign-a-port-mapping-to-an-existing-docker-container/38783433#38783433
+
+Sources:
+
+- https://stackoverflow.com/questions/19335444/how-do-i-assign-a-port-mapping-to-an-existing-docker-container/38783433#38783433
+- https://mybrainimage.wordpress.com/2017/02/05/docker-change-port-mapping-for-an-existing-container/
 
 ## nbgrader import example
 
