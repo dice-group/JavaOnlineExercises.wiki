@@ -4,6 +4,8 @@
   Docker installation on VM starting with Ubuntu 16.04 LTS
 * [[Debug]]  
   Information to handle errors
+* [[HTTPS]]  
+  Create certificates using letsencrypt
 * [[Backup]]  
   Using SSH/rsync to create backups
 * [[Software]]  
