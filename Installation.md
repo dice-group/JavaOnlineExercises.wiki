@@ -7,7 +7,7 @@ This file provides installation information for
 
 # Docker installation on Ubuntu 16.04 virtual machine
 
-## Upgrade to Ubuntu 18.04 LTS
+### Upgrade to Ubuntu 18.04 LTS
 
     sudo apt-get update
     sudo apt-get upgrade --yes
@@ -17,7 +17,7 @@ This file provides installation information for
 Source: http://www.ubuntubuzz.com/2018/04/how-to-upgrade-ubuntu-from-1604-lts-to-1804-lts-using-command-lines.html
 
 
-## Docker installation
+### Docker installation
 
     sudo apt-get update
     sudo apt-get install -y apt-transport-https ca-certificates curl software-properties-common
@@ -61,3 +61,10 @@ Source: https://docs.docker.com/install/linux/docker-ce/ubuntu/#os-requirements
 
 You should be able to login and create notebooks via your browser.  
 The URL depends on your configuration settings, e.g. [https://localhost/](https://localhost/).
+
+
+### Final additions
+
+* [[Debug]] Information to handle errors
+* [[HTTPS]] Create certificates using letsencrypt
+* [[Backup]] Using SSH/rsync to create backups
