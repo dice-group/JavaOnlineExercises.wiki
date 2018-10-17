@@ -8,6 +8,8 @@ If there occurs any error after mounting (e.g. after execution of nbgraderutils 
 ls -a /home/nbgadmin/
 .  ..
 ```
+In the Dockerfile, a backup is created (`cp -R /home/nbgadmin/ /home/.nbgadmin/`).  
+Try to restore the backup.
 
 ## 500 : Internal Server Error
 
@@ -43,7 +45,7 @@ drwxr-xr-x 2 nbguser  nbguser  4096 Jan 11 11:11 nbguser
 
 ## Formgrader extension does not appear for the admin account
 
-In the admin home directory, there should be configuration files to enable the extensions.
+In the admin home directory, there should be configuration files to enable the extensions.  
 Check [section Extensions](#extensions) in this document to set the configuration.
 
 # General
