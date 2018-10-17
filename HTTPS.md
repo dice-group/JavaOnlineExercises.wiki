@@ -28,3 +28,10 @@ Run the installation on the VM/host, not inside of the docker container.
 * Get [certbot-auto](https://certbot.eff.org/lets-encrypt/ubuntuother-nginx) for Nginx on Ubuntu (other). It "_automatically enables HTTPS on your website with EFF's Certbot, deploying Let's Encrypt certificates_".
 * Run `./certbot-auto --nginx` and enter your domain name.
 * You'll find your certificates at `/etc/letsencrypt/live/`
+
+Docker container:
+
+* Copy (or create a symlink to) the certificates into the docker container.  
+* Edit `/mnt/jupyterhub_config.py` and change the entries
+    * c.JupyterHub.ssl_cert
+    * c.JupyterHub.ssl_key
