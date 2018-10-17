@@ -1,4 +1,11 @@
-# Installation on Ubuntu 16.04 virtual machine
+This file provides installation information for
+
+- Installation of Docker on a virtual machine or other Ubuntu server
+- Installation of nbgraderutils
+
+
+
+# Docker installation on Ubuntu 16.04 virtual machine
 
 ## Upgrade to Ubuntu 18.04 LTS
 
@@ -8,7 +15,6 @@
     sudo do-release-upgrade
 
 Source: http://www.ubuntubuzz.com/2018/04/how-to-upgrade-ubuntu-from-1604-lts-to-1804-lts-using-command-lines.html
-
 
 
 ## Docker installation
@@ -27,63 +33,31 @@ Source: http://www.ubuntubuzz.com/2018/04/how-to-upgrade-ubuntu-from-1604-lts-to
 
 Source: https://docs.docker.com/install/linux/docker-ce/ubuntu/#os-requirements
 
-# Installation of nbgraderutils (Dockerfile and shell scripts)
 
-Download the shell scripts and the Dockerfile.  
-The files can be found in the code repository:  
-https://github.com/dice-group/nbgraderutils  
-You can use git clone or wget.  
 
-## Example for diceapp
+# Installation of nbgraderutils
 
-Login to your virtual machine via ssh.  
-Download the needed files:
-
-    wget https://raw.githubusercontent.com/dice-group/nbgraderutils/master/diceapp/docker/Dockerfile
-    wget https://raw.githubusercontent.com/dice-group/nbgraderutils/master/diceapp/scripts/build.sh
-    wget https://raw.githubusercontent.com/dice-group/nbgraderutils/master/diceapp/scripts/run.sh
-    wget https://raw.githubusercontent.com/dice-group/nbgraderutils/master/diceapp/scripts/bash.sh
+    # Get the dockerfile and executable shell scripts
+    wget https://github.com/dice-group/nbgraderutils/raw/master/docker/1-build-image.sh
+    wget https://github.com/dice-group/nbgraderutils/raw/master/docker/2-run-container.sh
+    wget https://github.com/dice-group/nbgraderutils/raw/master/docker/Dockerfile
+    wget https://github.com/dice-group/nbgraderutils/raw/master/scripts/bash.sh
     chmod +x *.sh
-
-Edit the files, if you want to change linux user names, docker container names, ports, or directories.  
-Build the docker image and run the docker container:
-
-    sudo ./build.sh
-    sudo ./run.sh
-
-Create passwords for admin and user (replace _PSW_):
-
-    sudo ./bash.sh 
-    usermod --password $(openssl passwd -1 PSW) nbgadmin
-    usermod --password $(openssl passwd -1 PSW) nbguser
-
-#### Ensure existence of configuration file:
-
-    ls /srv/jupyterhub/jupyterhub_config.py
-
-If file does not exist, try:
-
-    mv /tmp/jupyterhub_config.py /srv/jupyterhub/jupyterhub_config.py
-
-If file does not exist, generate the file like described in the Dockerfile.
-
-#### Ensure existence of home directories
-
-    ls /home/
-
-If directory is empty, create the home directories for users:
-
-    mkhomedir_helper nbgadmin
-    mkhomedir_helper nbguser
-
-Other wise an error will occur: _Error: 500 POST /hub/api/users/USERNAME/server: Spawner failed to start [status=1]_.
-
-#### Restart
-
-Exit the docker container bash and restart the docker container to reload the configuration:
-
-    exit
-    docker restart diceapp
+    
+    # Optional: Edit the files to set IDs, ports, directories, etc.
+    # Especially check, if the mount point in 2-run-container.sh is correct:
+    # MOUNT_DIR_HOST="/mnt/nbgjava"
+   
+    # Create the docker image
+    sudo ./1-build-image.sh 
+    
+    # Create the docker container
+    sudo ./2-run-container.sh 
+    
+    # Change the passwords for the two existing users
+    sudo ./bash.sh
+    usermod --password $(openssl passwd -1 <PSW>) nbgadmin
+    usermod --password $(openssl passwd -1 <PSW>) nbguser
 
 You should be able to login and create notebooks via your browser.  
-The URL depends on your configuration settings, e.g. [https://localhost/](https://localhost/) or [http://localhost:8000/](http://localhost:8000/).
+The URL depends on your configuration settings, e.g. [https://localhost/](https://localhost/).
