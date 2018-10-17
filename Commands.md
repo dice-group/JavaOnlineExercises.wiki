@@ -26,7 +26,7 @@ Source: https://www.digitalocean.com/community/tutorials/how-to-remove-docker-im
 
 - Get ID of container: `sudo docker inspect <CONTAINERNAME> | grep Id`
 - Change port: `sudo nano /var/lib/docker/containers/<CONTAINERID>/hostconfig.json`
-- Restart docker daemon
+- Restart docker (clear caches): `systemctl restart docker`
 
 Source: https://stackoverflow.com/questions/19335444/how-do-i-assign-a-port-mapping-to-an-existing-docker-container/38783433#38783433
 
