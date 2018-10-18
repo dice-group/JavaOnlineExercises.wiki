@@ -66,5 +66,6 @@ The URL depends on your configuration settings, e.g. [https://localhost/](https:
 ### Final additions
 
 * [[Debug]] Information to handle errors
+* [[CreateStudents]] Scripts to generate student accounts
 * [[HTTPS]] Create certificates using letsencrypt
 * [[Backup]] Using SSH/rsync to create backups
