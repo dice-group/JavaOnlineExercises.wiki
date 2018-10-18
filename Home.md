@@ -8,6 +8,8 @@
   Create certificates using letsencrypt
 * [[Backup]]  
   Using SSH/rsync to create backups
+* [[CreateStudents]]  
+  Scripts to generate student accounts
 * [[Software]]  
   Links to used applications
 * [[Commands]]  
