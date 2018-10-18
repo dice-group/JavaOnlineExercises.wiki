@@ -4,12 +4,12 @@
   Docker installation on VM starting with Ubuntu 16.04 LTS
 * [[Debug]]  
   Information to handle errors
+* [[CreateStudents]]  
+  Scripts to generate student accounts
 * [[HTTPS]]  
   Create certificates using letsencrypt
 * [[Backup]]  
   Using SSH/rsync to create backups
-* [[CreateStudents]]  
-  Scripts to generate student accounts
 * [[Software]]  
   Links to used applications
 * [[Commands]]  
