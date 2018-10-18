@@ -48,6 +48,18 @@ drwxr-xr-x 2 nbguser  nbguser  4096 Jan 11 11:11 nbguser
 In the admin home directory, there should be configuration files to enable the extensions.  
 Check [section Extensions](#extensions) in this document to set the configuration.
 
+
+## Error in configuration file, container can not start
+
+Copy the config file to the host, edit it, and copy it to the container
+
+```
+sudo docker cp <containerName>:/srv/jupyterhub/jupyterhub_config.py ./
+sudo nano jupyterhub_config.py 
+sudo docker cp ./jupyterhub_config.py <containerName>:/srv/jupyterhub/jupyterhub_config.py
+```
+
+
 # General
 
 ## Configuration files
