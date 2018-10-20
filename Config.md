@@ -1,7 +1,21 @@
 # Default configuration files
 
-- `/mnt/`[`jupyterhub_config.py`](#jupyterhub_configpy) -> `/srv/jupyterhub/jupyterhub_config.py`
 - `/mnt/`[`nbgrader_config.py`](#nbgrader_configpy) -> `/opt/conda/etc/jupyter/nbgrader_config.py`
+- `/mnt/`[`jupyterhub_config.py`](#jupyterhub_configpy) -> `/srv/jupyterhub/jupyterhub_config.py`
+
+
+
+## nbgrader_config.py
+
+```python
+c = get_config()
+c.Exchange.course_id = "default-course"
+c.Exchange.root = '/srv/nbgrader/exchange'
+c.ClearSolutions.code_stub = {
+'python': '# YOUR CODE HERE',
+'java': '// YOUR CODE HERE',
+}
+```
 
 
 
@@ -929,17 +943,4 @@ c.JupyterHub.ssl_key = "/opt/ssl/key.pem"
 
 ## The number of threads to allocate for encryption
 #c.CryptKeeper.n_threads = 6
-```
-
-
-## nbgrader_config.py
-
-```python
-c = get_config()
-c.Exchange.course_id = "default-course"
-c.Exchange.root = '/srv/nbgrader/exchange'
-c.ClearSolutions.code_stub = {
-'python': '# YOUR CODE HERE',
-'java': '// YOUR CODE HERE',
-}
 ```
