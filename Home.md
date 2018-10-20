@@ -11,7 +11,7 @@
 * [[Backup]]  
   Using SSH/rsync to create backups
 * [[Config]]  
-  Links to used applications
+  Default configuration settings
 * [[Software]]  
   Links to used applications
 * [[Commands]]  
