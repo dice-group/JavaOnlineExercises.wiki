@@ -10,6 +10,8 @@
   Create certificates using letsencrypt
 * [[Backup]]  
   Using SSH/rsync to create backups
+* [[Config]]  
+  Links to used applications
 * [[Software]]  
   Links to used applications
 * [[Commands]]  
