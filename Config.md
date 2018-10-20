@@ -23,6 +23,8 @@ c.ClearSolutions.code_stub = {
 
 ## jupyterhub_config.py
 
+Documentation: [API 0.9.4](https://jupyterhub.readthedocs.io/en/0.9.4/api/index.html)
+
 - `c.Authenticator.admin_users = set(["nbgadmin"])`
 - `c.JupyterHub.ssl_cert = "/opt/ssl/cert.pem"`
 - `c.JupyterHub.ssl_key = "/opt/ssl/key.pem"`
