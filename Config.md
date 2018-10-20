@@ -7,6 +7,8 @@
 
 ## nbgrader_config.py
 
+Documentation: [nbgrader configuration options](https://nbgrader.readthedocs.io/en/stable/configuration/config_options.html)
+
 ```python
 c = get_config()
 c.Exchange.course_id = "default-course"
