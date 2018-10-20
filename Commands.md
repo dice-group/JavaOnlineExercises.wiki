@@ -1,5 +1,15 @@
 # Commands
 
+## Edit config
+
+```
+sudo docker cp nbgjava:/opt/conda/etc/jupyter/nbgrader_config.py ./
+sudo chown <USER> nbgrader_config.py 
+nano nbgrader_config.py 
+sudo docker cp ./nbgrader_config.py nbgjava:/opt/conda/etc/jupyter/nbgrader_config.py
+sudo docker restart nbgjava
+```
+
 ## Docker
 
 List docker elements
