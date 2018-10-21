@@ -1,7 +1,7 @@
 # Default configuration files
 
-- `/mnt/`[`nbgrader_config.py`](#nbgrader_configpy) -> `/opt/conda/etc/jupyter/nbgrader_config.py`
-- `/mnt/`[`jupyterhub_config.py`](#jupyterhub_configpy) -> `/srv/jupyterhub/jupyterhub_config.py`
+- `/mnt/nbgrader_config.py -> /opt/conda/etc/jupyter/nbgrader_config.py`
+- `/mnt/jupyterhub_config.py -> /srv/jupyterhub/jupyterhub_config.py`
 
 
 
@@ -77,7 +77,7 @@ Documentation: [API 0.9.4](https://jupyterhub.readthedocs.io/en/0.9.4/api/index.
 #c.JupyterHub.admin_access = False
 
 ## DEPRECATED since version 0.7.2, use Authenticator.admin_users instead.
-c.Authenticator.admin_users = set(["nbgadmin"])
+#c.JupyterHub.admin_users = set()
 
 ## Allow named single-user servers per user
 #c.JupyterHub.allow_named_servers = False
@@ -800,7 +800,7 @@ c.JupyterHub.ssl_key = "/opt/ssl/key.pem"
 #  Admin access should be treated the same way root access is.
 #  
 #  Defaults to an empty set, in which case no user has admin access.
-#c.Authenticator.admin_users = set()
+c.Authenticator.admin_users = set(["nbgadmin"])
 
 ## Automatically begin the login process
 #  
