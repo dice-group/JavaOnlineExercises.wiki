@@ -37,18 +37,13 @@ Source: https://docs.docker.com/install/linux/docker-ce/ubuntu/#os-requirements
 
 # Installation of nbgraderutils
 
-    # Get the dockerfile and executable shell scripts
-    wget https://github.com/dice-group/nbgraderutils/raw/master/docker/1-build-image.sh
-    wget https://github.com/dice-group/nbgraderutils/raw/master/docker/2-run-container.sh
-    wget https://github.com/dice-group/nbgraderutils/raw/master/docker/Dockerfile
-    wget https://github.com/dice-group/nbgraderutils/raw/master/scripts/bash.sh
-    chmod +x *.sh
+    # Edit the file scripts/2-run-container.sh
+    # The directory which is used to access files for backups will be overwritten: 
+    MOUNT_DIR_HOST="/mnt/nbgjava"
     
-    # Optional: Edit the files to set IDs, ports, directories, etc.
-    # Especially check, if the mount point in 2-run-container.sh is correct:
-    # MOUNT_DIR_HOST="/mnt/nbgjava"
-   
     # Create the docker image
+    # A log file build.log will be updated during the execution
+    cd docker
     sudo ./1-build-image.sh 
     
     # Create the docker container
