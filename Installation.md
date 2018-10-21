@@ -40,17 +40,13 @@ The directory which is used to access files for backups will be **overwritten**:
     MOUNT_DIR_HOST="/mnt/nbgjava"
 
 ### Create the docker image and container
-
-    cd docker
     
     # Create the docker image
     # A log file build.log will be updated during the execution
-    sudo ./1-build-image.sh 
+    sudo ./docker/1-build-image.sh 
     
     # Create the docker container
-    sudo ./2-run-container.sh 
-    
-    cd ..
+    sudo ./docker/2-run-container.sh 
 
 ### Change the passwords for the two existing users
 
