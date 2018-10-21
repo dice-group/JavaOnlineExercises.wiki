@@ -49,13 +49,13 @@ The directory which is used to access files for backups will be overwritten:
     
     # Create the docker container
     sudo ./2-run-container.sh 
-
+    
+    cd ..
 
 ### Change the passwords for the two existing users
 
-    cd scripts
-    sudo ./change-password.sh nbgadmin <PSW>
-    sudo ./change-password.sh nbguser <PSW>
+    sudo scripts/change-password.sh nbgadmin <PSW>
+    sudo scripts/change-password.sh nbguser <PSW>
 
 
 You should be able to login and create notebooks via your browser: [https://localhost:8000](https://localhost:8000).
