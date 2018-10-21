@@ -35,7 +35,7 @@ Source: https://docs.docker.com/install/linux/docker-ce/ubuntu/#os-requirements
 ### Configuration
 
 Edit the file `scripts/2-run-container.sh`  
-The directory which is used to access files for backups will be overwritten:
+The directory which is used to access files for backups will be **overwritten**:
 
     MOUNT_DIR_HOST="/mnt/nbgjava"
 
