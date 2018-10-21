@@ -1,11 +1,6 @@
-This file provides installation information for
+# Docker installation
 
-- Installation of Docker on a virtual machine or other Ubuntu server
-- Installation of nbgraderutils
-
-
-
-# Docker installation on Ubuntu 16.04 virtual machine
+Based on a Ubuntu 16.04 virtual machine
 
 ### Upgrade to Ubuntu 18.04 LTS
 
@@ -37,20 +32,28 @@ Source: https://docs.docker.com/install/linux/docker-ce/ubuntu/#os-requirements
 
 # Installation of nbgraderutils
 
-    # Edit the file scripts/2-run-container.sh
-    # The directory which is used to access files for backups will be overwritten: 
+### Configuration
+
+Edit the file `scripts/2-run-container.sh`  
+The directory which is used to access files for backups will be overwritten:
+
     MOUNT_DIR_HOST="/mnt/nbgjava"
+
+### Create the docker image and container
+
+    cd docker
     
     # Create the docker image
     # A log file build.log will be updated during the execution
-    cd docker
     sudo ./1-build-image.sh 
     
     # Create the docker container
     sudo ./2-run-container.sh 
-    
-    # Change the passwords for the two existing users
-    cd ../scripts/
+
+
+### Change the passwords for the two existing users
+
+    cd scripts
     sudo ./change-password.sh nbgadmin <PSW>
     sudo ./change-password.sh nbguser <PSW>
 
