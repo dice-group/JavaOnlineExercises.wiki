@@ -50,12 +50,12 @@ Source: https://docs.docker.com/install/linux/docker-ce/ubuntu/#os-requirements
     sudo ./2-run-container.sh 
     
     # Change the passwords for the two existing users
-    sudo ./bash.sh
-    usermod --password $(openssl passwd -1 <PSW>) nbgadmin
-    usermod --password $(openssl passwd -1 <PSW>) nbguser
+    cd ../scripts/
+    sudo ./change-password.sh nbgadmin <PSW>
+    sudo ./change-password.sh nbguser <PSW>
 
-You should be able to login and create notebooks via your browser.  
-The URL depends on your configuration settings, e.g. [https://localhost/](https://localhost/).
+
+You should be able to login and create notebooks via your browser: [https://localhost:8000](https://localhost:8000).
 
 
 ### Final additions
