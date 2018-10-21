@@ -32,6 +32,10 @@ Source: https://docs.docker.com/install/linux/docker-ce/ubuntu/#os-requirements
 
 # Installation of nbgraderutils
 
+### Download
+
+Download the latest version as ZIP file: https://github.com/dice-group/nbgraderutils/archive/master.zip
+
 ### Configuration
 
 Edit the file `scripts/2-run-container.sh`  
