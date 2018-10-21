@@ -29,9 +29,34 @@ Run the installation on the VM/host, not inside of the docker container.
 * Run `./certbot-auto --nginx` and enter your domain name.
 * You'll find your certificates at `/etc/letsencrypt/live/`
 
-Docker container:
+### Docker container - Version A
 
 * Copy (or create a symlink to) the certificates into the docker container.  
 * Edit `/mnt/jupyterhub_config.py` and change the entries
     * c.JupyterHub.ssl_cert
     * c.JupyterHub.ssl_key
+
+### Docker container - Version B
+
+Make a backup
+
+    sudo docker exec nbgsnlp mv /opt/ssl/cert.pem /opt/ssl/original_cert.pem
+    sudo docker exec nbgsnlp mv /opt/ssl/key.pem /opt/ssl/original_key.pem
+
+Installed certificates may be only reachable via symlinks  
+This can cause problems on `docker cp`
+
+    sudo ls -la /etc/letsencrypt/live/diceapp.cs.upb.de/
+    cert.pem -> ../../archive/diceapp.cs.upb.de/cert1.pem
+    chain.pem -> ../../archive/diceapp.cs.upb.de/chain1.pem
+    fullchain.pem -> ../../archive/diceapp.cs.upb.de/fullchain1.pem
+    privkey.pem -> ../../archive/diceapp.cs.upb.de/privkey1.pem
+
+Copy original files
+
+    sudo docker cp /etc/letsencrypt/archive/diceapp.cs.upb.de/fullchain1.pem nbgjava:/opt/ssl/cert.pem
+    sudo docker cp /etc/letsencrypt/archive/diceapp.cs.upb.de/privkey1.pem nbgjava:/opt/ssl/key.pem
+
+Restart
+
+    sudo docker restart nbgsnlp
