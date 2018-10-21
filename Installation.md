@@ -48,11 +48,21 @@ The directory which is used to access files for backups will be **overwritten**:
     # Create the docker container
     sudo ./docker/2-run-container.sh 
 
-### Change the passwords for the two existing users
+### Initialize
 
-    sudo ./scripts/change-password.sh nbgadmin <PSW>
-    sudo ./scripts/change-password.sh nbguser <PSW>
+This script copies example assignments to the docker container.  
+It also creates 3 test users.
 
+    sudo ./scripts/initialize.sh
+
+### Change the passwords for the existing users
+
+    sudo ./scripts/change-password.sh nbgadmin <PSW1>
+    sudo ./scripts/change-password.sh nbguser <PSW2>
+    
+    sudo ./scripts/change-password.sh nbgtesta <PSW3>
+    sudo ./scripts/change-password.sh nbgtestb <PSW4>
+    sudo ./scripts/change-password.sh nbgtestc <PSW5>
 
 You should be able to login and create notebooks via your browser: [https://localhost:8000](https://localhost:8000).
 
@@ -60,6 +70,7 @@ You should be able to login and create notebooks via your browser: [https://loca
 ### Final additions
 
 * [[Debug]] Information to handle errors
-* [[CreateStudents]] Scripts to generate student accounts
+* [[CreateStudents]] Scripts to generate additional student accounts
 * [[HTTPS]] Create certificates using letsencrypt
 * [[Backup]] Using SSH/rsync to create backups
+* [[Config]] Change the default configuration settings
