@@ -23,7 +23,7 @@
 
 # Credits
 
-Data Science Group at Paderborn University
+Data Science (DICE) Group at Paderborn University
 
-* Code https://github.com/dice-group
-* Web http://dice.cs.uni-paderborn.de
+* DICE Web: http://dice.cs.uni-paderborn.de
+* DICE Code: https://github.com/dice-group
