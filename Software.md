@@ -40,7 +40,19 @@
 * Code https://github.com/dice-group/nbgraderutils
 * Wiki https://github.com/dice-group/nbgraderutils/wiki
 
-# Docker
+# Environment
+
+## conda
+
+* Docs https://conda.io/docs/
+
+## conda forge
+
+* Docs https://conda-forge.org/docs/
+* Web https://conda-forge.org/
+* nbgrader package https://anaconda.org/conda-forge/nbgrader
+
+## Docker
 
 * Ubuntu https://hub.docker.com/_/ubuntu/
 * Jupyterhub https://hub.docker.com/r/jupyterhub/jupyterhub/
