@@ -41,11 +41,14 @@ Source: https://www.digitalocean.com/community/tutorials/how-to-remove-docker-im
 - Change port: `sudo nano /var/lib/docker/containers/<CONTAINERID>/hostconfig.json`
 - Start docker: `systemctl start docker`
 
-
 Sources:
 
 - https://stackoverflow.com/questions/19335444/how-do-i-assign-a-port-mapping-to-an-existing-docker-container/38783433#38783433
 - https://mybrainimage.wordpress.com/2017/02/05/docker-change-port-mapping-for-an-existing-container/
+
+### Remove default nbgrader container & mount point
+
+    sudo docker stop nbgjava ; sudo docker rm nbgjava ; sudo rm -rf /mnt/nbgjava/
 
 ## nbgrader import example
 
