@@ -33,3 +33,16 @@ chmod go-rwx ~/.ssh/id_EXAMPLE_CS_UPB_DE
 ```
 rsync -r -e ssh ADMIN@EXAMPLE.CS.UPB.DE:FILEORDIR LOCALDIR
 ```
+
+## Clone image for debugging
+
+```
+# Create an image using the container of interest
+sudo docker commit nbgsnlp tmp
+
+# Duplicate the mount directory
+cp -R /mnt/nbgsnlp/ /tmp/tmpnbgsnlp
+
+# Start a new container using the image and the mount directory duplicate
+sudo docker run -t -d -p 8000:8000 -v /tmp/tmpnbgsnlp:/home/nbgadmin --name tmp tmp:latest
+```
