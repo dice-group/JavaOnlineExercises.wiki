@@ -3,7 +3,7 @@
 * [[Installation]]  
   Docker installation on VM starting with Ubuntu 16.04 LTS
 * [[Debug]]  
-  Information to handle errors
+  Troubleshooting: Information to handle errors
 * [[CreateStudents]]  
   Scripts to generate student accounts
 * [[HTTPS]]  
@@ -14,6 +14,8 @@
   Default configuration settings
 * [[Software]]  
   Links to used applications
+* [[Modifications]]  
+  Code changes in used software
 * [[Commands]]  
   Various helpful commands
 
