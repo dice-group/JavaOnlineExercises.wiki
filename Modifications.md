@@ -25,3 +25,9 @@
             self._sanitizing = True
 
 ```
+
+## Find code files
+
+* `find / -name "autograde.py" | grep nbgrader`
+* `find / -name "base.py" | grep nbgrader`
+* on conda installations, the _lib_ path is used (not the _pkgs_ path)
