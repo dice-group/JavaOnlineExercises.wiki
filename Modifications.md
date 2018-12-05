@@ -23,8 +23,23 @@
             pass
         finally:
             self._sanitizing = True
+```
+
+
+## Do not delete autograded directories on errors
+
+* Original code:  
+  https://github.com/jupyter/nbgrader/blob/v0.5.4/nbgrader/converters/base.py#L260
+* Modification:  
+  Comment out remove command
 
 ```
+self.log.warning("NOT Removing failed assignment: {}".format(dest))
+#self.log.warning("Removing failed assignment: {}".format(dest))
+#rmtree(dest)
+```
+
+
 
 ## Find code files
 
