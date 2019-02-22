@@ -1,6 +1,6 @@
 # nbgraderutils wiki
 
-* [[Installation]]  
+* **[[Installation]]**  
   Docker installation on VM starting with Ubuntu 16.04 LTS
 * [[Debug]]  
   Troubleshooting: Information to handle errors
@@ -16,6 +16,8 @@
   Links to used applications
 * [[Modifications]]  
   Code changes in used software
+* [[Updates]]  
+  Steps for developers to create a new version
 * [[Commands]]  
   Various helpful commands
 
