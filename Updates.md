@@ -12,3 +12,5 @@
   * As nbgadmin, the autograding process should be successful.  
     Depending on the variable _testShouldPass_, the **score** should be 0 or 1.
   * Repreat the steps, but set _testShouldPass_ to true (or false).
+* Check kernel (notebooks) shutdown after 20 minutes. (Green icons become gray.)
+* Check server shutdown after 60 minutes in the [admin view](https://localhost:8000/hub/admin).
