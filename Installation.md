@@ -38,6 +38,7 @@ Download and unzip the latest version as ZIP file:
 
     wget https://github.com/dice-group/nbgraderutils/archive/master.zip
     unzip master.zip
+    cd nbgraderutils-master
 
 ### Configuration
 
