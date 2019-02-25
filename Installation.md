@@ -34,7 +34,10 @@ Source: https://docs.docker.com/install/linux/docker-ce/ubuntu/#os-requirements
 
 ### Download
 
-Download the latest version as ZIP file: https://github.com/dice-group/nbgraderutils/archive/master.zip
+Download and unzip the latest version as ZIP file:
+
+    wget https://github.com/dice-group/nbgraderutils/archive/master.zip
+    unzip master.zip
 
 ### Configuration
 
