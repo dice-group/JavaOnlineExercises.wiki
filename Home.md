@@ -1,4 +1,4 @@
-# nbgraderutils wiki
+# JOE wiki
 
 * **[[Installation]]**  
   Docker installation on VM starting with Ubuntu 16.04 LTS
