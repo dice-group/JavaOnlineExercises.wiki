@@ -1,4 +1,4 @@
-# JOE wiki
+# Java Online Exercises (JOE) wiki
 
 (formerly: nbgraderutils)
 
