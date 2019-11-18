@@ -1,5 +1,7 @@
 ## Process every notebook, even on timeouts
 
+* Test, if everything is executed, even on timeouts  
+  [TimeoutContinuationTest](https://github.com/dice-group/JavaOnlineExercises/tree/e6cf15dabd76faa25cd6aa778cef6799e18d9f75/examples/TimeoutContinuationTest)
 * Original code:  
   https://github.com/jupyter/nbgrader/blob/v0.5.4/nbgrader/converters/autograde.py#L180
 * Modification:  
