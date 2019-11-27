@@ -46,3 +46,19 @@ cp -R /mnt/nbgsnlp/ /tmp/tmpnbgsnlp
 # Start a new container using the image and the mount directory duplicate
 sudo docker run -t -d -p 8000:8000 -v /tmp/tmpnbgsnlp:/home/nbgadmin --name tmp tmp:latest
 ```
+
+## Backup container
+
+Info: https://tuhrig.de/difference-between-save-and-export-in-docker/
+
+```
+# persist container
+sudo docker export snlp1920 > snlp1920dockerexport.tar
+
+# copy file
+
+# test on local system
+$ sudo docker import snlp1920dockerexport.tar 
+sha256:7df4821412e00440f570106e75e0d144a574f612f8e4b1854a9ad737e49f11f4
+$ sudo docker run  -i -t 7df4821412e0 /bin/bash
+```
