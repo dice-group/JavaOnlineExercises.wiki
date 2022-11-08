@@ -1,3 +1,7 @@
+### Generate users 
+
+`./generate-users.sh users2.csv 51 99` generates 49 users in a CSV file ready to generate passwords.
+
 ### Generate passwords
 
 To generate passwords for a list of users, you can use the script [generate-passwords.sh](https://github.com/dice-group/nbgraderutils/blob/master/scripts/generate-passwords.sh).
