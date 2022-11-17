@@ -26,6 +26,7 @@
 # Notes
 
 * An (outdated) instance including a C++ kernel can be accessed in branch [dice-projectgroup-application](https://github.com/dice-group/nbgraderutils/tree/dice-projectgroup-application)
+* [[Export gradebook]]
 
 # Credits
 
